@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/Users/miguelrosgarcia/Desktop/INGENIERÍA INFORMÁTICA/notas-universidad\" && git branch -m main2112)"
+    ]
+  }
+}
